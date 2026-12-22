@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/gemini-google-ai-payment/)）
+
 # Gemini 会员怎么付款：Google AI Pro 被拒、绑卡验证扣款过不了、卡上 GOOGLE*ONE 21M 是什么（2026 年 12 月复查）
 
 > 核实日期：2026-12-22（北京时间）。价格、规则以各服务官方页面为准，可能随时调整。
