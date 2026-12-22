@@ -121,7 +121,7 @@ Google 写明，续费没扣上会先进 7 天宽限期（会员照常用、Goog
 
 利益相关：本文由 Pink Card 团队整理，这一节讲的是我们自己的产品。
 
-[Pink Card](https://pinkcard.cc/) 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），运营方是加拿大本地金融科技公司 Pink Wallet Technology Inc.，在加拿大 FINTRAC 登记为货币服务商（MSB，注册号 C100001073，可在 [FINTRAC 官方查询页](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 核对），有 [iOS App](https://apps.apple.com/us/app/id6756553472)。网页选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱；续充付款后 5–10 分钟内到卡，卡号不变，Google 那边不用重新绑卡。和 Google 没有官方关系，也改变不了 Google 的地区规则。
+[Pink Card](https://pinkcard.cc/?s=github&c=gh05) 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），运营方是加拿大本地金融科技公司 Pink Wallet Technology Inc.，在加拿大 FINTRAC 登记为货币服务商（MSB，注册号 C100001073，可在 [FINTRAC 官方查询页](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 核对），有 [iOS App](https://apps.apple.com/us/app/id6756553472)。网页选面值、支付宝扫码付款，约 1–2 分钟自动把卡号、有效期、CVV 发到邮箱；续充付款后 5–10 分钟内到卡，卡号不变，Google 那边不用重新绑卡。和 Google 没有官方关系，也改变不了 Google 的地区规则。
 
 费用：开卡费 $10 + 服务费 3%（按「面值 + $10」算）；支付宝付款另加 3% 通道费；月费 $2.50（每月 1 号从卡内余额扣）；每笔扣款 $1，失败也收（失败的每卡每月最多收 3 笔）；续充 $5 + 5%（按「续充额 + $5」算）。网页预设面值 $50 起，例如 $110 面值合计 $123.60（不含支付宝 3%）。
 
